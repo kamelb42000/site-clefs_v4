@@ -3,3 +3,5 @@ build.mjs
 serve.mjs
 docs/
 .claude/
+.env*
+.vercel/
