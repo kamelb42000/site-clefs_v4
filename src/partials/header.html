@@ -1,0 +1,35 @@
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar-items">
+      <span>{{icon:pin}}Partout dans la <strong style="color:#fff">Loire (42)</strong></span>
+      <span class="hide-sm">{{icon:tag}}Devis gratuit, sans engagement</span>
+    </div>
+    <div class="topbar-items">
+      <a href="mailto:contact@association-laclefs.fr" class="hide-sm">{{icon:mail}}contact@association-laclefs.fr</a>
+      <a href="tel:+33679149340">{{icon:phone}}06 79 14 93 40</a>
+    </div>
+  </div>
+</div>
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand" aria-label="La CLEFS — accueil">
+      <img src="images/logo.jpg" alt="" width="94" height="40"/>
+      <span><b>La CLEFS</b><small>Conciergerie solidaire · Loire</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      {{navLinks}}
+    </nav>
+    <a href="contact.html?objet=devis" class="btn btn--green btn--desk">Devis gratuit {{icon:arrow}}</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav"><span></span></button>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <nav aria-label="Navigation mobile">
+      {{navLinks}}
+  </nav>
+  <div class="btns">
+    <a href="contact.html?objet=devis" class="btn btn--green">Demander un devis gratuit {{icon:arrow}}</a>
+    <a href="tel:+33679149340" class="btn btn--ghost">{{icon:phone}} 06 79 14 93 40</a>
+  </div>
+</div>

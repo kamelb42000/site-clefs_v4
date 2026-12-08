@@ -1,0 +1,136 @@
+<!--meta {
+  "title": "Contact & devis gratuit | La CLEFS — Association solidaire dans la Loire",
+  "description": "Demandez un devis gratuit pour un débarras, un déménagement, un nettoyage ou des petits travaux dans la Loire. Réponse sous 48 h ouvrées. 06 79 14 93 40."
+} -->
+
+<section class="page-head" style="padding-bottom:50px">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Accueil</a> / Contact</div>
+    <div class="eyebrow">Contact &amp; devis</div>
+    <h1 class="reveal">Parlons de <span class="hl">votre besoin.</span></h1>
+    <p class="lead reveal d1">Devis gratuit, demande d'aide, bénévolat ou partenariat : écrivez-nous, nous répondons sous 48 heures ouvrées.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px" id="formulaire">
+  <div class="wrap contact-grid">
+
+    <aside class="contact-side">
+      <div class="c-card reveal">
+        <h3>Nous joindre directement</h3>
+        <a class="c-line" href="tel:+33679149340"><span class="ic">{{icon:phone}}</span><span><small>Téléphone</small><strong>06 79 14 93 40</strong></span></a>
+        <a class="c-line" href="mailto:contact@association-laclefs.fr"><span class="ic">{{icon:mail}}</span><span><small>E-mail</small><strong>contact@association-laclefs.fr</strong></span></a>
+        <div class="c-line"><span class="ic">{{icon:pin}}</span><span><small>Zone d'intervention</small><strong>Toute la Loire (42)</strong></span></div>
+      </div>
+      <div class="c-card c-card--ink reveal d1">
+        <h3>Pour un devis rapide, précisez :</h3>
+        <ul>
+          <li>le service souhaité et votre commune ;</li>
+          <li>le volume ou la surface (nombre de pièces, m²…) ;</li>
+          <li>l'accès : étage, ascenseur, stationnement ;</li>
+          <li>vos dates souhaitées.</li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="form-card reveal d1">
+      <h2>Envoyer une demande</h2>
+      <p>Les champs marqués d'un <span class="req">*</span> sont obligatoires.</p>
+
+      <div class="intent" role="group" aria-label="Raccourcis : objet de votre demande">
+        <button type="button" data-objet="devis" aria-pressed="false"><b>Un devis</b><span>Débarras, déménagement, nettoyage, travaux</span></button>
+        <button type="button" data-objet="aide" aria-pressed="false"><b>Une aide</b><span>Situation difficile, moyens limités</span></button>
+        <button type="button" data-objet="benevole" aria-pressed="false"><b>M'engager</b><span>Bénévolat, don, partenariat</span></button>
+      </div>
+
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">Prénom <span class="req">*</span></label>
+            <input type="text" id="firstName" name="firstName" required autocomplete="given-name"/>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Nom <span class="req">*</span></label>
+            <input type="text" id="lastName" name="lastName" required autocomplete="family-name"/>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">E-mail <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="nom@exemple.fr" required autocomplete="email"/>
+          </div>
+          <div class="form-group">
+            <label for="phone">Téléphone</label>
+            <input type="tel" id="phone" name="phone" placeholder="06 12 34 56 78" autocomplete="tel"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Objet de votre demande <span class="req">*</span></label>
+          <select id="subject" name="objet" required>
+            <option value="" disabled selected>Choisissez un objet…</option>
+            <option value="devis">Demande de devis</option>
+            <option value="aide">Demande d'aide solidaire</option>
+            <option value="benevole">Devenir bénévole</option>
+            <option value="partenariat">Proposition de partenariat</option>
+            <option value="don">Don &amp; soutien</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group" data-show-for="devis" hidden>
+            <label for="service">Type de service <span class="req">*</span></label>
+            <select id="service" name="service">
+              <option value="" disabled selected>Choisissez un service…</option>
+              <option value="Débarras">Débarras &amp; valorisation</option>
+              <option value="Déménagement">Aide au déménagement</option>
+              <option value="Nettoyage">Nettoyage &amp; remise en état</option>
+              <option value="Petits travaux">Travaux du quotidien</option>
+              <option value="Plusieurs services">Plusieurs services</option>
+            </select>
+          </div>
+          <div class="form-group" data-show-for="devis aide" hidden>
+            <label for="commune">Commune d'intervention <span class="req">*</span></label>
+            <input type="text" id="commune" name="commune" placeholder="Ex. Saint-Étienne, Roanne…" autocomplete="address-level2"/>
+            <p class="form-hint">Nous intervenons dans toute la Loire (42).</p>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Votre message <span class="req">*</span></label>
+          <textarea id="message" name="message" placeholder="Décrivez votre besoin : nature de l'intervention, volume, accès, dates souhaitées…" required></textarea>
+        </div>
+        <div class="form-group form-consent">
+          <input type="checkbox" id="consent" name="consentement" value="oui" required/>
+          <label for="consent">J'accepte que mes données soient utilisées pour traiter ma demande, conformément à la <a href="confidentialite.html">politique de confidentialité</a>. <span class="req">*</span></label>
+        </div>
+        <input type="checkbox" name="botcheck" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+        <div class="form-error" id="formError" role="alert" hidden>
+          <p><strong>Votre message n'a pas pu être envoyé.</strong> Vérifiez votre connexion et réessayez, ou contactez-nous au <a href="tel:+33679149340">06 79 14 93 40</a> ou à <a href="mailto:contact@association-laclefs.fr">contact@association-laclefs.fr</a>.</p>
+        </div>
+        <button type="submit" class="btn btn--green form-submit">Envoyer ma demande {{icon:send}}</button>
+        <p class="form-legal">Vos données servent uniquement à répondre à votre demande. Elles ne sont jamais revendues ni cédées.</p>
+      </form>
+
+      <div class="form-success" id="formSuccess" role="status">
+        <div class="ic">{{icon:check}}</div>
+        <h3>Merci, votre demande est bien partie&nbsp;!</h3>
+        <p style="color:var(--muted)">Un membre de l'équipe vous répond sous 48 heures ouvrées. Pour une urgence, appelez le <a href="tel:+33679149340">06 79 14 93 40</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand">
+  <div class="wrap">
+    <div class="head head--center">
+      <div class="keybar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <h2 class="reveal">Vos questions</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Le devis est-il vraiment gratuit&nbsp;?</summary><div><p>Oui, gratuit et sans engagement. Vous recevez un devis clair et décidez ensuite, sans pression.</p></div></details>
+      <details class="reveal"><summary>Comment se passe le premier contact&nbsp;?</summary><div><p>Un membre de l'équipe vous recontacte sous 48 heures ouvrées pour comprendre votre besoin. Si nécessaire, nous passons voir sur place avant d'établir le devis.</p></div></details>
+      <details class="reveal"><summary>À qui s'adressent vos services&nbsp;?</summary><div><p>À tous : particuliers, propriétaires et locataires, professionnels, bailleurs et collectivités. Les personnes en situation de fragilité peuvent bénéficier de notre volet solidaire.</p></div></details>
+      <details class="reveal"><summary>Que faites-vous de mes données&nbsp;?</summary><div><p>Elles servent uniquement à traiter votre demande et ne sont jamais revendues. Tous les détails dans notre <a href="confidentialite.html">politique de confidentialité</a>.</p></div></details>
+      <details class="reveal"><summary>Comment devenir bénévole&nbsp;?</summary><div><p>Choisissez « Devenir bénévole » dans le formulaire. Nous vous proposerons un échange pour présenter l'association et trouver ensemble les missions qui vous correspondent.</p></div></details>
+    </div>
+  </div>
+</section>

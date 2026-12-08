@@ -1,0 +1,5 @@
+src/
+build.mjs
+serve.mjs
+docs/
+.claude/
